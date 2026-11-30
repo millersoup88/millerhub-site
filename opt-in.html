@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>MillerHub — Opt-in</title>
+    <meta
+      name="description"
+      content="Opt in to receive MillerHub text messages about Yukon Millers football schedules, practices, booster club alerts, and dues payment links."
+    />
+    <link rel="stylesheet" href="assets/styles.css" />
+    <script src="assets/optin.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header>
+      <div class="container">
+        <div class="brandbar" role="banner">
+          <div class="brand">
+            <div class="logo" aria-hidden="true"></div>
+            <div>
+              <h1>MillerHub</h1>
+              <p>Yukon Millers Football Text Line</p>
+            </div>
+          </div>
+          <nav aria-label="Primary navigation">
+            <a class="navlink" href="index.html">Home</a>
+            <a class="navlink" href="opt-in.html" aria-current="page">Opt-in</a>
+            <a class="navlink" href="pay.html">Pay Dues</a>
+            <a class="navlink" href="privacy.html">Privacy</a>
+            <a class="navlink" href="terms.html">Terms</a>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <div class="container">
+        <section class="hero" aria-label="Opt-in form">
+          <h2>Opt in to MillerHub texts</h2>
+          <p>
+            This page is a static demo for reviewers. Submitting the form below does
+            <strong>not</strong> store or send any information anywhere.
+          </p>
+        </section>
+
+        <section class="card" style="margin-top: 14px" aria-label="Consent-based opt-in">
+          <h3>Consent-based sign-up</h3>
+
+          <form class="form" data-optin-form="true">
+            <label>
+              Name
+              <input
+                type="text"
+                name="name"
+                autocomplete="name"
+                required
+                placeholder="Your name"
+              />
+            </label>
+
+            <label>
+              Mobile number
+              <input
+                type="tel"
+                name="mobile"
+                inputmode="tel"
+                autocomplete="tel"
+                required
+                placeholder="(###) ###-####"
+              />
+            </label>
+
+            <div class="consent" aria-label="SMS consent">
+              <div class="consent-row">
+                <input id="consent" name="consent" type="checkbox" required />
+                <div class="consent-text">
+                  <label for="consent" style="font-weight: 600; margin: 0">
+                    I agree to receive recurring text messages from MillerHub about Yukon Millers
+                    football schedules, practices, booster club alerts and dues at
+                    the number provided. Consent is not a condition of purchase. Message frequency
+                    varies. Msg &amp; data rates may apply. Reply HELP for help, STOP to opt out.
+                  </label>
+                  <div style="margin-top: 8px">
+                    By opting in you agree to the
+                    <a href="privacy.html">Privacy Policy</a>
+                    and
+                    <a href="terms.html">Terms &amp; Conditions</a>.
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="actions">
+              <button type="submit">Submit opt-in (demo)</button>
+              <button class="secondary" type="reset">Clear</button>
+            </div>
+          </form>
+
+          <div
+            class="notice success"
+            data-optin-result="true"
+            tabindex="-1"
+            hidden
+            aria-label="Submission result"
+          >
+            <strong>Thank you.</strong> Your opt-in request was received for this demo page.
+            <br />
+            <strong>Nothing was stored or sent anywhere</strong> because this is a static website.
+            <div style="margin-top: 10px" class="actions">
+              <button class="secondary" type="button" data-optin-reset="true">Submit another</button>
+              <a class="navlink" href="privacy.html">Privacy Policy</a>
+              <a class="navlink" href="terms.html">Terms &amp; Conditions</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="card" style="margin-top: 14px" aria-label="Contact">
+          <h3>Need help?</h3>
+          <p>
+            Contact: <span class="mono">millersoup88+hub@gmail.com</span>
+            <br />
+            Reply <span class="mono">HELP</span> for help or <span class="mono">STOP</span> to opt out.
+          </p>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      <div class="container">
+        <div class="footer-grid">
+          <p class="fineprint">
+            <strong>MillerHub</strong> — a text-message info line for Yukon Millers football families
+            in Yukon, OK.
+          </p>
+          <div class="footer-links" aria-label="Footer links">
+            <a href="index.html">Home</a>
+            <a href="opt-in.html">Opt-in</a>
+            <a href="pay.html">Pay Dues</a>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="terms.html">Terms &amp; Conditions</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
+
