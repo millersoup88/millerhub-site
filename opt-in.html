@@ -38,16 +38,19 @@
       <div class="container">
         <section class="hero" aria-label="Opt-in form">
           <h2>Opt in to MillerHub texts</h2>
-          <p>
-            This page is a static demo for reviewers. Submitting the form below does
-            <strong>not</strong> store or send any information anywhere.
-          </p>
+          <p>Signups are reviewed by hand.</p>
         </section>
 
         <section class="card" style="margin-top: 14px" aria-label="Consent-based opt-in">
           <h3>Consent-based sign-up</h3>
 
-          <form class="form" data-optin-form="true">
+          <form
+            class="form"
+            data-optin-form="true"
+            action="mailto:millersoup88+hub@gmail.com?subject=MillerHub%20text%20opt-in"
+            method="post"
+            enctype="text/plain"
+          >
             <label>
               Name
               <input
@@ -92,7 +95,7 @@
             </div>
 
             <div class="actions">
-              <button type="submit">Submit opt-in (demo)</button>
+              <button type="submit">Submit opt-in</button>
               <button class="secondary" type="reset">Clear</button>
             </div>
           </form>
@@ -104,9 +107,9 @@
             hidden
             aria-label="Submission result"
           >
-            <strong>Thank you.</strong> Your opt-in request was received for this demo page.
-            <br />
-            <strong>Nothing was stored or sent anywhere</strong> because this is a static website.
+            <strong>Thanks!</strong> Your email app should open with your signup request. Send it to
+            finish. Signups are reviewed by hand, usually within 2 business days, and you'll get a
+            confirmation text.
             <div style="margin-top: 10px" class="actions">
               <button class="secondary" type="button" data-optin-reset="true">Submit another</button>
               <a class="navlink" href="privacy.html">Privacy Policy</a>

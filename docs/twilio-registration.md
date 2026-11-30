@@ -26,6 +26,7 @@ MillerHub is operated by **Trent Smith** for **Yukon Millers football families**
   - The opt-in form includes **name** and **mobile number** fields and an **unchecked** required consent checkbox.
   - The consent checkbox label explicitly states the program name (MillerHub), the types of messages (schedules, practices, booster club alerts, dues), that consent is not a condition of purchase, message frequency varies, msg & data rates may apply, and STOP/HELP instructions.
   - The opt-in page includes links to the Privacy Policy and Terms & Conditions directly next to the consent language.
+  - On submit, the website opens the user's email app with a prefilled message to **millersoup88+hub@gmail.com** containing the user's name, mobile number, the consent text, and the date. Signups are reviewed by hand before the number is added.
 - Opt out: Reply **STOP**
 - Help: Reply **HELP**
 
